@@ -2,6 +2,13 @@ version = 1
 revision = 5
 requires-python = ">=3.12"
 
+[manifest]
+members = [
+    "day1",
+    "day4",
+    "day5",
+]
+
 [[package]]
 name = "annotated-types"
 version = "0.8.0"
@@ -37,6 +44,26 @@ wheels = [
 name = "day1"
 version = "0.1.0"
 source = { editable = "." }
+dependencies = [
+    { name = "groq" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "groq", specifier = ">=1.7.0" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+]
+
+[[package]]
+name = "day4"
+version = "0.1.0"
+source = { editable = "day4" }
+
+[[package]]
+name = "day5"
+version = "0.1.0"
+source = { editable = "day5" }
 dependencies = [
     { name = "groq" },
     { name = "python-dotenv" },
